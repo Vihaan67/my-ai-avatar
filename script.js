@@ -28,6 +28,7 @@ const AVATAR_STYLES = {
 const avatarContainer = document.getElementById('avatarContainer');
 const styleBtns = document.querySelectorAll('.style-btn');
 const colorPicker = document.getElementById('colorPicker');
+const bgPicker = document.getElementById('bgPicker');
 const nameInput = document.getElementById('userName');
 const ageInput = document.getElementById('userAge');
 const generateBtn = document.getElementById('btn-generate');
@@ -63,6 +64,11 @@ function setupEventListeners() {
     colorPicker.addEventListener('input', (e) => {
         currentAvatarState.color = e.target.value;
         updateAvatarDisplay();
+    });
+
+    // Background Picker
+    bgPicker.addEventListener('input', (e) => {
+        document.body.style.background = e.target.value;
     });
 
     // Inputs
