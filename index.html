@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids AI Avatar Creator</title>
+    <!-- Use Google Fonts for fun typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Comic+Neue:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+        <div class="bubble b4"></div>
+        <div class="star s1"><i class="fas fa-star"></i></div>
+        <div class="star s2"><i class="fas fa-star"></i></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-robot"></i> My AI Avatar Pal</h1>
+            <p>Create your friend and let them say hello!</p>
+        </header>
+
+        <main class="card-layout">
+            <!-- Left Side: Avatar Display -->
+            <section class="avatar-preview-section">
+                <div class="avatar-stage" id="avatarStage">
+                    <div class="avatar-container bounce-animation" id="avatarContainer">
+                        <!-- SVG Avatar will be injected here by JS -->
+                        <div class="avatar-placeholder">
+                            <i class="fas fa-user-astronaut fa-5x"></i>
+                        </div>
+                        <div class="mouth-overlay" id="mouth"></div>
+                    </div>
+                </div>
+
+                <div class="controls-row">
+                    <button id="btn-download" class="action-btn icon-btn" title="Save Picture">
+                        <i class="fas fa-camera"></i>
+                    </button>
+                    <button id="btn-speak" class="action-btn icon-btn primary-btn" title="Speak!">
+                        <i class="fas fa-volume-up"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Right Side: Customization & Input -->
+            <section class="controls-section">
+                <div class="input-group">
+                    <label>Choose Your Pal:</label>
+                    <div class="avatar-selector">
+                        <button class="style-btn active" data-type="robot"><i
+                                class="fas fa-robot"></i><br>Robot</button>
+                        <button class="style-btn" data-type="animal"><i class="fas fa-cat"></i><br>Animal</button>
+                        <button class="style-btn" data-type="superhero"><i class="fas fa-mask"></i><br>Hero</button>
+                        <button class="style-btn" data-type="alien"><i
+                                class="fab fa-reddit-alien"></i><br>Alien</button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>My Pal's Color:</label>
+                    <input type="color" id="colorPicker" value="#4FD1C5">
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="userName">My Name:</label>
+                        <input type="text" id="userName" placeholder="Type your name..." maxlength="15">
+                    </div>
+                    <div class="input-group narrow">
+                        <label for="userAge">Age:</label>
+                        <select id="userAge">
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8" selected>8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="action-area">
+                    <button id="btn-generate" class="mega-btn">
+                        <i class="fas fa-magic"></i> Generate Intro!
+                    </button>
+                </div>
+
+                <div class="result-area hidden" id="resultArea">
+                    <div class="chat-bubble">
+                        <p id="introText">Hi there! I'm ready to meet you!</p>
+                    </div>
+                    <button id="btn-copy" class="text-btn"><i class="far fa-copy"></i> Copy</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Marked library for markdown parsing if needed, though simple text is fine -->
+    <script src="script.js"></script>
+</body>
+
+</html>
