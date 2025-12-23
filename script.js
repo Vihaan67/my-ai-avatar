@@ -19,7 +19,7 @@ let currentAvatarState = {
 // Avatar Definitions (Using FontAwesome classes for simplicity)
 const AVATAR_STYLES = {
     robot: { img: 'assets/robot.png', color: '#BDC3C7' },
-    animal: { img: 'assets/animal.png', color: '#F39C12' },
+    animal: { img: 'assets/dog.png', color: '#F39C12' },
     superhero: { img: 'assets/superhero.png', color: '#E74C3C' },
     alien: { img: 'assets/alien.png', color: '#2ECC71' }
 };
@@ -180,9 +180,9 @@ function generateMockResponse() {
             `Loading fun modules... Complete! I am ${name}. My sensors detect that you are awesome! Let's build a spaceship!`
         ],
         animal: [
-            `Purr... Hello! I'm ${name} the magical cat! I'm ${age} and I love chasing laser pointers and napping on clouds. Meow!`,
-            `Roar! Just kidding, I'm friendly! I'm ${name}. I have soft fur, big dreams, and I love snacks!`,
-            `Squeak! I am ${name}! I might be small, but I have a big heart. Let's go explore the jungle together!`
+            `Woof! Hello! I'm ${name} the best dog ever! I'm ${age} and I love chasing ball and wagging my tail. Woof!`,
+            `Bark! I'm ${name}. I have fluffy fur, big dreams, and I love treats! Let's play fetch!`,
+            `Yip! I am ${name}! I might be a puppy, but I can run super fast. Let's go to the park!`
         ],
         superhero: [
             `Up, up, and away! I'm Captain ${name}! With my super speed, I can finish my homework in 1 second! Justice never sleeps!`,
